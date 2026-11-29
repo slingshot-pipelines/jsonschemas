@@ -15,9 +15,6 @@
     "path": {
       "$ref": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/fields/v1/path.schema.json"
     },
-    "release": {
-      "$ref": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/fields/v1/release.schema.json"
-    },
     "subpaths": {
       "description": "Optional layout of the website within the component path. When omitted, the source is the component path, the build output is dist, and there is no infrastructure",
       "type": "object",
