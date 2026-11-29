@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/component/v1/terraform-module.schema.json",
+  "title": "Terraform Module component",
+  "description": "A single Terraform module component of a project",
+  "type": "object",
+  "required": [ "type", "component", "path" ],
+  "properties": {
+    "type": {
+      "const": "terraform-module"
+    },
+    "component": {
+      "$ref": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/fields/v1/component.schema.json"
+    },
+    "path": {
+      "$ref": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/fields/v1/path.schema.json"
+    },
+    "tag-prefix": {
+      "description": "Semver tags will be prefixed with this value. For example, if tag-prefix=v, the 0.0.0 tag will be v0.0.0. Defaults to v",
+      "type": "string",
+      "default": "v"
+    }
+  },
+  "additionalProperties": false
+}
