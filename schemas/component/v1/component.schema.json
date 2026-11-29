@@ -89,6 +89,22 @@
       "if": {
         "properties": {
           "type": {
+            "const": "terraform-module"
+          }
+        }
+      },
+      "then": {
+        "dependentSchemas": {
+          "type": {
+            "$ref": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/component-types/v1/terraform-module.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
             "const": "terraform-modules"
           }
         }
@@ -118,7 +134,7 @@
       }
     }
   ],
-  "required": [ "type", "component", "path" ],
+  "required": [ "type", "component" ],
   "properties": {
     "type": {
       "enum": [
@@ -127,6 +143,7 @@
         "lambda",
         "library",
         "s3-website",
+        "terraform-module",
         "terraform-modules",
         "terragrunt-infra"
       ]
