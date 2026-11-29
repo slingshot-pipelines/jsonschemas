@@ -16,6 +16,7 @@
       "$ref": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/fields/v1/path.schema.json"
     },
     "release": {
+      "default": true,
       "$ref": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/fields/v1/release.schema.json"
     },
     "source-language": {
