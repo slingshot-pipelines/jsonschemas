@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/slingshot-pipelines/jsonschemas/main/schemas/fields/v1/release.schema.json",
+  "title": "Release flag",
+  "description": "Whether the component should be released. Defaults to true. If explicitly false, release workflows skip the component",
+  "type": "boolean",
+  "default": true
+}
